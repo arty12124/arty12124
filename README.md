@@ -24,7 +24,6 @@
 </p>
 
 <a id="skills"></a>
-## 🧠 Технологии и инструменты
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -77,7 +76,6 @@
 </p>
 
 <a id="stats"></a>
-## 📊 GitHub статистика
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=arty12124&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&icon_color=8B5CF6"/>
@@ -97,7 +95,6 @@
 </p>
 
 <a id="snake"></a>
-## 🐍 Активность вкладов
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/arty12124/arty12124/output/github-snake-dark.svg" alt="snake animation"/>
@@ -109,7 +106,7 @@
 
 
 <a id="contact"></a>
-## 📬 Связаться со мной
+## Связь
 
 <p align="center"><b>Готов к новым проектам и сотрудничеству!</b></p>
 
