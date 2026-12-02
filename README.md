@@ -107,16 +107,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4"/>
 </p>
 
-<a id="trophies"></a>
-## 🏆 GitHub трофеи
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=arty12124&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6"/>
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4"/>
-</p>
 
 <a id="contact"></a>
 ## 📬 Связаться со мной
